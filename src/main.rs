@@ -376,7 +376,7 @@ fn main() {
 
             while let Some(record) = records.iter_record().unwrap() {
                 //let seq = record.seq();
-                let len = record.len() as i64; // here have to accomodate bigger numbers, as bases can get > 2^32
+                let len = record.seq().len() as i64; // here have to accomodate bigger numbers, as bases can get > 2^32
 
                 reads += 1;
                 bases += len;
